@@ -1,0 +1,27 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Open95: Build",
+      "type": "process",
+      "command": "make",
+      "group": { "kind": "build", "isDefault": true },
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Open95: Boot in QEMU",
+      "type": "process",
+      "command": "make",
+      "args": ["run"],
+      "problemMatcher": "$gcc"
+    },
+    {
+      "label": "Open95: Test boot",
+      "type": "process",
+      "command": "make",
+      "args": ["test"],
+      "group": "test",
+      "problemMatcher": "$gcc"
+    }
+  ]
+}
